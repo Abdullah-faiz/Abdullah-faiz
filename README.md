@@ -1,5 +1,7 @@
 # **Rana Abdullah Faiz | Lead Software Engineer 🚀 | Python & AI Solutions ⚡**
 
+https://abdullahfaiz.com/
+
 * 👨‍💻 **Lead Software Engineer** with **5+ years** of experience
 * 🚀 Specializes in building **scalable backend systems**, **AI-driven applications**, and **cloud-native solutions**
 * ⚡ Expert in **Python/Django**,**React** **REST APIs**, and **microservices architecture**
@@ -100,6 +102,7 @@ I architect and develop **high-performance backend systems** and **AI-powered ap
 Looking for a **Lead Software Engineer** to architect your next big project? Let's discuss how I can help!
 
 * 📧 **Email**: [Abdullahfaiz017@gmail.com](mailto:Abdullahfaiz017@gmail.com)
+*  W **Website** https://abdullahfaiz.com/resume/
 * 📱 **Phone**: +92-316-4125850
 * 💼 **LinkedIn**: [linkedin.com/in/abdullahfaiz17](https://www.linkedin.com/in/abdullahfaiz17/)
 * 💼 **Upwork**: [Upwork.com/freelancers/~013bde165c26e7920c](https://www.upwork.com/freelancers/~013bde165c26e7920c)
